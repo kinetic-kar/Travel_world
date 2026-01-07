@@ -1,0 +1,128 @@
+.blog__card {
+    margin-bottom: 2rem;
+}
+
+.blog__card__wrapper {
+    border: none;
+    box-shadow: rgba(220, 178, 178, 0.2) 0px 18px 50px -10px;
+    transition: transform 0.3s;
+    border-radius: 5px;
+}
+
+.blog__card__wrapper:hover {
+    transform: translateY(-5px);
+}
+
+.blog__img {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px 5px 0 0;
+}
+
+.blog__img img {
+    width: 100%;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.blog__img:hover img {
+    transform: scale(1.05);
+}
+
+.featured__label {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 0.3rem 0.6rem;
+    border-radius: 3px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    z-index: 1;
+}
+
+.blog__card__body {
+    padding: 1.2rem;
+}
+
+.blog__meta {
+    font-size: 0.9rem;
+    color: var(--heading-color);
+}
+
+.blog__author i {
+    margin-right: 0.3rem;
+}
+
+.blog__title {
+    margin-top: 0.8rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.blog__title a {
+    color: var(--heading-color);
+    text-decoration: none;
+}
+
+.blog__title a:hover {
+    color: var(--secondary-color);
+}
+
+.blog__footer {
+    margin-top: 1rem;
+}
+
+.readmore__btn {
+    background-color: var(--secondary-color);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+}
+
+.readmore__btn:hover {
+    background-color: var(--primary-color);
+}
+.viall__btn .btn1 {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    padding: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    color: var(--secondary-color);
+    border: 2px solid var(--secondary-color);
+    transition: all 0.3s ease;
+  }
+  
+  .viall__btn .btn1:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+  }
+  
+  .viall__btn .btn1.active {
+    background-color: var(--primary-color) !important;
+    color: #fff;
+    border-color: var(--primary-color);
+  }
+  
+  .viall__btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0.2rem; /* ↓ Reduced to bring buttons closer */
+    gap: 0.2rem;
+  }
+  .featured-blog-slider .slick-slide {
+    padding: 0 10px;
+  }

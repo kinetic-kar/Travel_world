@@ -1,0 +1,32 @@
+.about__services,
+.about__why,
+.about__community {
+  padding: 60px 0;
+  background-color: #fff;
+}
+
+.service__box {
+  background-color: #fefefe;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+}
+
+.service__box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.why__list {
+  list-style: none;
+  padding-left: 0;
+  font-size: 16px;
+  line-height: 2;
+}
+
+.why__list li::before {
+  content: "✔️";
+  margin-right: 10px;
+  color: #ff5722;
+}
